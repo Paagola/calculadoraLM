@@ -1,0 +1,81 @@
+body {
+    height: 100vh; /* Ocupa toda la altura de la pantalla */
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centrado horizontal */
+    align-items: center;     /* Centrado vertical */
+    
+}
+
+.fondoCalculadora {
+    width: 250px;
+    height: 400px;
+    background-color: rgb(43, 42, 42);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.textoPantalla {
+    background-color: black;
+    margin: 15px;
+    margin-bottom: 5px;
+    font-size: 2rem;
+    text-align: right;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: bold;
+    color: white;
+    font-family: 'Orbitron';
+}
+
+.botones-cabecera img {
+    height: 100%; 
+    width: 2rem;
+    object-fit: contain;
+}
+
+.botones button {
+    padding: 5px;
+    font-family: 'Orbitron';
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+.botones {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 5px; 
+    padding: 10px;
+}
+
+.botones-cabecera{
+    padding: 0; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%; 
+    width: 100%;
+}
+
+.botones-cabecera {
+    background-color: grey;
+    color: white;
+}
+
+.resetear {
+    grid-column: span 2;
+}
+
+.cero {
+    grid-column: span 2;
+}
+
+.botones-operando, .botones-numero {
+    height: 45px;
+}
+
+.botones-operando {
+    background-color: aqua ;
+}
